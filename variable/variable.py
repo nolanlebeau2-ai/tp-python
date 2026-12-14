@@ -1,0 +1,5 @@
+nom_station = type("Toit Batiment B")
+temperature = type (21.5)
+humidite = type(65)
+en_ligne = type(True)
+print(f"Station {nom_station} : {temperature}, {humidite} % d'humidité")
